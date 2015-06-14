@@ -9,3 +9,7 @@ Here's a list of all the tutorials and references we used for SLUMBER!
 [Billboarding techniques](http://www.lighthouse3d.com/opengl/billboarding/)
 
 [View Frustum Culling](http://www.lighthouse3d.com/tutorials/view-frustum-culling/)
+
+[Shadow Mapping in OpenGL](http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-16-shadow-mapping/)
+
+[Percentage-Closer Soft Shadows](http://developer.download.nvidia.com/shaderlibrary/docs/shadow_PCSS.pdf)
